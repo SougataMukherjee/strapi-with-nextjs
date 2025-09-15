@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_testimonial_testimonials",
+  "info": {
+    "displayName": "Testimonial"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "clientName": {
+      "type": "string"
+    },
+    "authorName": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "logo_url": {
+      "type": "string"
+    },
+    "authorImage_url": {
+      "type": "string"
+    },
+    "order": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}

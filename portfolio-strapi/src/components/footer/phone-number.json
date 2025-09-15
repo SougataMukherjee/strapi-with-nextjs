@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_footer_phone_numbers",
+  "info": {
+    "displayName": "phone-number"
+  },
+  "options": {},
+  "attributes": {
+    "country": {
+      "type": "string"
+    },
+    "number": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

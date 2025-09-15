@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_footer_social_icons",
+  "info": {
+    "displayName": "social-icon"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "link": {
+      "type": "string"
+    },
+    "icon_url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

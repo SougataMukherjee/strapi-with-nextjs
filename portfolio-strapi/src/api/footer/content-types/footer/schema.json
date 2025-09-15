@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "footers",
+  "info": {
+    "singularName": "footer",
+    "pluralName": "footers",
+    "displayName": "footer"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "social_icons": {
+      "type": "dynamiczone",
+      "components": [
+        "footer.social-icon"
+      ]
+    },
+    "phone_numbers": {
+      "type": "dynamiczone",
+      "components": [
+        "footer.phone-number"
+      ]
+    }
+  }
+}
