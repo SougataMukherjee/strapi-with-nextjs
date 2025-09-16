@@ -103,13 +103,16 @@ export interface TestimonialTestimonial extends Struct.ComponentSchema {
     displayName: 'Testimonial';
   };
   attributes: {
-    authorImage_url: Schema.Attribute.String;
+    authorImage: Schema.Attribute.String;
     authorName: Schema.Attribute.String;
     clientName: Schema.Attribute.String;
     description: Schema.Attribute.RichText;
-    logo_url: Schema.Attribute.String;
+    logo: Schema.Attribute.String;
     name: Schema.Attribute.String;
     order: Schema.Attribute.Integer;
+    paragraphOne: Schema.Attribute.Text;
+    paragraphTwo: Schema.Attribute.Text;
+    pragraphThree: Schema.Attribute.Text;
     role: Schema.Attribute.String;
   };
 }

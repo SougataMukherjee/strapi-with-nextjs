@@ -20,14 +20,23 @@
     "description": {
       "type": "richtext"
     },
-    "logo_url": {
+    "logo": {
       "type": "string"
     },
-    "authorImage_url": {
+    "authorImage": {
       "type": "string"
     },
     "order": {
       "type": "integer"
+    },
+    "paragraphOne": {
+      "type": "text"
+    },
+    "paragraphTwo": {
+      "type": "text"
+    },
+    "pragraphThree": {
+      "type": "text"
     }
   },
   "config": {}
